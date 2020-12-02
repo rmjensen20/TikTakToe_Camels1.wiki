@@ -35,7 +35,7 @@ Instructions print to inform the players of the rules and how to properly play t
 # Sequence of Play and What to Expect
 Players enter their names and the program randomly assigns the first player to go. Player 1 can choose between "X" and "O" and Player 2 gets assigned the leftover symbol. Player 1 then begins by marking any of the 3x3 squares with their chosen symbol. Player 2 then follows. The aim is to create a straight line; either horizontally, vertically, or diagonally with their symbol. Players must try to accomplish this before their opponent while at the same time preventing them from creating a straight line. 
 
-#How to End the Game
+# How to End the Game
 * 3 possible outcomes - Player 1 wins, Player 2 wins, Tie game
 * If Player 1 gets three in a row. Player 1 wins.
 * If Player 2 gets three in a row. Player 2 wins
