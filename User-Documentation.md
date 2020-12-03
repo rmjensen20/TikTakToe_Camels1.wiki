@@ -41,3 +41,4 @@ Players enter their names and the program randomly assigns the first player to g
 * If Player 2 gets three in a row. Player 2 wins
 * If none of the players get three in a row and all spaces are filled, it ends in a tie. 
 After any of the three possible solutions are reached a prompt will appear that asks if the players would like to play again. To end the game, players will have to respond to this prompt with any of the acceptable variations of No. 
+* Game_log.log will automatically be generated once the game starts to play, and will be updated with all of the log statements as the game occurs
